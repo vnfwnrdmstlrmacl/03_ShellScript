@@ -1,0 +1,39 @@
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+
+172.16.6.201 linux201.example.com linux201
+192.168.10.10 main.example.com main
+192.168.10.20 server1.example.com server1
+192.168.10.30 server2.example.com server2
+172.16.6.200 linux.200.example.com linux200
+172.16.6.202 linux.202.example.com linux202
+172.16.6.203 linux.203.example.com linux203
+172.16.6.204 linux.204.example.com linux204
+172.16.6.205 linux.205.example.com linux205
+172.16.6.206 linux.206.example.com linux206
+172.16.6.207 linux.207.example.com linux207
+172.16.6.208 linux.208.example.com linux208
+172.16.6.209 linux.209.example.com linux209
+172.16.6.210 linux.210.example.com linux210
+172.16.6.211 linux.211.example.com linux211
+172.16.6.212 linux.212.example.com linux212
+172.16.6.213 linux.213.example.com linux213
+172.16.6.214 linux.214.example.com linux214
+172.16.6.215 linux.215.example.com linux215
+172.16.6.216 linux.216.example.com linux216
+172.16.6.217 linux.217.example.com linux217
+172.16.6.218 linux.218.example.com linux218
+172.16.6.219 linux.219.example.com linux219
+172.16.6.220 linux.220.example.com linux220
+172.16.6.221 linux.221.example.com linux221
+172.16.6.222 linux.222.example.com linux222
+172.16.6.223 linux.223.example.com linux223
+172.16.6.224 linux.224.example.com linux224
+172.16.6.225 linux.225.example.com linux225
+172.16.6.226 linux.226.example.com linux226
+172.16.6.227 linux.227.example.com linux227
+172.16.6.228 linux.228.example.com linux228
+172.16.6.229 linux.229.example.com linux229
+172.16.6.230 linux.230.example.com linux230
